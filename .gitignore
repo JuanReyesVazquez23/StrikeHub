@@ -1,7 +1,10 @@
-.env
 __pycache__/
 *.pyc
 venv/
 .venv/
 *.db
 .DS_Store
+node_modules
+
+.env
+.vscode/
